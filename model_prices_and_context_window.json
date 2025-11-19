@@ -8623,6 +8623,21 @@
         "output_cost_per_token": 0.0,
         "output_vector_size": 2560
     },
+    "doubao-seedream-4-0-250828": {
+        "input_cost_per_token": 0.0,
+        "litellm_provider": "volcengine",
+        "max_input_tokens": 4000,
+        "max_tokens": 4000,
+        "metadata": {
+            "notes": "Volcengine Doubao Seedream 4.0 text-to-image generation model. Supports image sizes from 512x512 to 2048x2048"
+        },
+        "mode": "image_generation",
+        "output_cost_per_image": 0.0,
+        "output_cost_per_token": 0.0,
+        "supported_endpoints": [
+            "/v1/images/generations"
+        ]
+    },
     "exa_ai/search": {
         "litellm_provider": "exa_ai",
         "mode": "search",
